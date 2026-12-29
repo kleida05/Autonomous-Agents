@@ -1,0 +1,321 @@
+#VRML_SIM R2023b utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/lights/protos/CeilingLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/robots/softbank/nao/protos/NaoRoom.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/robots/softbank/nao/protos/VisualArmature.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/school_furniture/protos/Book.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/plants/protos/BunchOfSunFlowers.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/tables/protos/Table.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/living_room_furniture/protos/Sofa.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/robots/softbank/nao/protos/Nao.proto"
+
+WorldInfo {
+  info [
+    "An Aldebaran's Nao H25 V5.0 robot in a living room"
+    "NAO is a programmable, 57-cm tall humanoid robot."
+    "The body has 25 degrees of freedom (DOF)."
+    "The sensors include 2 cameras, 4 microphones, sonar rangefinder, 2 IR emitters and receivers, 1 inertial board, and 8 pressure sensors."
+  ]
+  title "NAO room"
+  basicTimeStep 10
+  contactProperties [
+    ContactProperties {
+      material1 "key"
+      material2 "keyhole"
+      coulombFriction [
+        0.2
+      ]
+    }
+    ContactProperties {
+      material1 "NAO foot material"
+      coulombFriction [
+        7
+      ]
+      bounce 0.3
+      bounceVelocity 0.003
+    }
+  ]
+}
+Viewpoint {
+  orientation 0.21799347644265446 -0.07559750167755891 -0.9730179145157386 3.792447227463689
+  position 3.82258150757495 -1.9698691564530297 2.4333273914407254
+}
+Background {
+  backUrl [
+    "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/robots/softbank/nao/worlds/textures/cubic/brown_floor_side.png"
+  ]
+  bottomUrl [
+    "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/robots/softbank/nao/worlds/textures/cubic/brown_floor_bottom.png"
+  ]
+  frontUrl [
+    "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/robots/softbank/nao/worlds/textures/cubic/brown_floor_side.png"
+  ]
+  leftUrl [
+    "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/robots/softbank/nao/worlds/textures/cubic/brown_floor_side.png"
+  ]
+  rightUrl [
+    "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/robots/softbank/nao/worlds/textures/cubic/brown_floor_side.png"
+  ]
+  topUrl [
+    "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/robots/softbank/nao/worlds/textures/cubic/brown_floor_top.png"
+  ]
+}
+CeilingLight {
+  translation 0 -0.84 2
+  pointLightIntensity 2
+  pointLightCastShadows TRUE
+}
+NaoRoom {
+}
+DEF PAINTING_BIG VisualArmature {
+  translation -2 -0.6 1.3
+  dimension 0.02 0.6 0.4
+  textureUrl [
+    "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/robots/softbank/nao/worlds/textures/nao_poster_5.jpg"
+  ]
+}
+DEF PAINTING_TOP VisualArmature {
+  translation -0.4 -2 1.3
+  rotation 0 0 1 1.5708
+  dimension 0.02 0.6 0.4
+  textureUrl [
+    "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/robots/softbank/nao/worlds/textures/nao_poster_1.jpg"
+  ]
+}
+DEF PAINTING_MIDDLE VisualArmature {
+  translation 0.4 -2 1.3
+  rotation 0 0 1 1.5708
+  dimension 0.02 0.6 0.4
+  textureUrl [
+    "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/robots/softbank/nao/worlds/textures/nao_poster_3.jpg"
+  ]
+}
+DEF PAINTING_VERTICAL VisualArmature {
+  translation 0.7 2 1.2
+  rotation 0 0 1 -1.5708
+  dimension 0.02 0.675 0.9
+  textureUrl [
+    "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/robots/softbank/nao/worlds/textures/nao_poster_2.jpg"
+  ]
+}
+Book {
+  hidden linearVelocity_0 -3.364791398295703e-17 -1.4121334232226637e-13 -1.6875389974302377e-15
+  hidden angularVelocity_0 9.782757386050277e-15 -3.640571355595293e-15 4.4745584821173355e-18
+  translation -0.18999789849810012 -0.16992001476974145 0.30996321576205993
+  rotation 0.6215268975823585 0.47687379860266493 0.6215269067288346 -2.251640479636511
+  name "book(1)"
+}
+BunchOfSunFlowers {
+  translation -1.57684 1.68439 0
+  rotation 0 0 1 -1.3118
+}
+Table {
+  translation 1.24888e-06 -0.34 0
+  rotation -9.58979e-09 9.58976e-09 -1 -1.5707953071795862
+  size 0.6 0.8 0.3
+}
+Sofa {
+  translation 0 -1.44 0
+  rotation 0 0 1 1.5708
+}
+Nao {
+  hidden position_0_0 -7.832825250090006e-13
+  hidden position2_0_0 -1.3924275872440803e-08
+  hidden position_0_1 1.400000208008595
+  hidden position2_0_1 6.62102550864373e-08
+  hidden position_0_2 1.497970102091814
+  hidden position2_0_2 -6.688403849974765e-08
+  hidden position_0_3 -4.9432149085901734e-08
+  hidden position_0_4 -1.637221518152522e-07
+  hidden linearVelocity_0 9.292139571331922e-08 -8.722359611499408e-08 -8.480629997052351e-09
+  hidden angularVelocity_0 1.353833204330856e-07 3.6129343553582345e-07 1.3451149072321683e-07
+  hidden translation_11 0 0 0.1265
+  hidden rotation_11 0 0 1 0
+  hidden linearVelocity_11 1.3880064709503687e-07 -1.0397871451244292e-07 -9.528647781027035e-09
+  hidden angularVelocity_11 1.3537942687072628e-07 3.6128843156813655e-07 1.3451106165399823e-07
+  hidden translation_18 0 -0.098 0.1
+  hidden rotation_18 3.310512754321861e-08 0.9999999999999986 3.9303783980960165e-08 1.4000002080085963
+  hidden position_18_0 1.8383038609542053e-10
+  hidden linearVelocity_18 1.1767355036600244e-07 -1.0081749039775583e-07 3.2109004927668874e-09
+  hidden angularVelocity_18 1.3538721697019062e-07 3.612982304807667e-07 1.3451081958162185e-07
+  hidden translation_19 0.105 -0.015 0
+  hidden rotation_19 1 0 0 0
+  hidden position_19_0 9.62593320442414e-09
+  hidden linearVelocity_19 9.800489913846524e-08 -9.360022329893131e-08 3.666479805934488e-09
+  hidden angularVelocity_19 1.353882194486324e-07 3.6129963866165894e-07 1.3451056811250662e-07
+  hidden translation_20 0 0 0
+  hidden rotation_20 0 0 1 0
+  hidden position_20_0 -3.164962418385393e-10
+  hidden linearVelocity_20 8.577134618448238e-08 -8.069981442992014e-08 -1.7714597559313688e-10
+  hidden angularVelocity_20 3.379509094950379e-07 1.5746188839716597e-07 1.8438398412052264e-07
+  hidden translation_21 0.05595 0 0
+  hidden rotation_21 1 0 0 0
+  hidden position_21_0 2.993742444969714e-10
+  hidden position_21_1 2.993792772390046e-10
+  hidden position_21_2 5.721440425806864e-11
+  hidden linearVelocity_21 7.704533724994323e-08 -5.7042741380966975e-08 -4.393620763408252e-09
+  hidden angularVelocity_21 3.376683019713833e-07 1.5774734270874946e-07 1.866975201780414e-07
+  hidden translation_22 0.069 -0.013 -0.005
+  hidden rotation_22 0 1 0 0.9599999709837088
+  hidden position_22_0 1.4352843699021235e-10
+  hidden linearVelocity_22 7.176716163528024e-08 -4.6282680887361055e-08 -3.938965959936989e-09
+  hidden angularVelocity_22 3.376681446550508e-07 1.577471920578014e-07 1.8669749367494392e-07
+  hidden translation_23 0.014 0 0
+  hidden rotation_23 0 0.9999999999999999 0 0.9599999900144905
+  hidden position_23_0 1.6288571648774435e-11
+  hidden linearVelocity_23 6.951092476585184e-08 -4.6258969019830885e-08 1.2164596719229165e-10
+  hidden angularVelocity_23 3.376681374918623e-07 1.5774717047891163e-07 1.866975014245729e-07
+  hidden translation_24 0.014 0 0
+  hidden rotation_24 0 0.9999999999999999 0 0.9599999998679243
+  hidden linearVelocity_24 6.92159098331514e-08 -4.9942041064606056e-08 3.76714641249525e-09
+  hidden angularVelocity_24 3.3766813617273166e-07 1.5774716491851075e-07 1.8669749451386917e-07
+  hidden translation_25 0.069 0.013 -0.005
+  hidden rotation_25 0 1 0 0.9599999709468332
+  hidden position_25_0 1.4353166680042325e-10
+  hidden linearVelocity_25 6.834534583949671e-08 -4.2838879847076194e-08 -6.599255127064291e-10
+  hidden angularVelocity_25 3.3766829235003237e-07 1.5774728919804181e-07 1.8669752097965684e-07
+  hidden translation_26 0.014 0 0
+  hidden rotation_26 0 1 0 0.9599999900131091
+  hidden position_26_0 1.629049023198259e-11
+  hidden linearVelocity_26 6.6089112333432e-08 -4.281516736639857e-08 3.4006857299026466e-09
+  hidden angularVelocity_26 3.376682175855435e-07 1.57747277188857e-07 1.8669751487694973e-07
+  hidden translation_27 0.014 0 0
+  hidden rotation_27 0 1 0 0.9599999998734872
+  hidden linearVelocity_27 6.579409938847292e-08 -4.649824594702532e-08 7.046188334077021e-09
+  hidden angularVelocity_27 3.3766826135403126e-07 1.5774730073807835e-07 1.8669750258226079e-07
+  hidden translation_28 0.049 0 -0.026
+  hidden position_28_0 3.510824902574382e-11
+  hidden linearVelocity_28 6.983932951801742e-08 -5.1912530678843894e-08 4.304681015732223e-09
+  hidden angularVelocity_28 3.3766829815842994e-07 1.577473295674802e-07 1.8669751883095986e-07
+  hidden translation_29 0.014 0 0
+  hidden rotation_29 0 -1 0 0.9599999977528507
+  hidden linearVelocity_29 6.909416864854037e-08 -4.749525051168922e-08 1.9200560993701997e-09
+  hidden angularVelocity_29 3.3766830691829836e-07 1.577473397769283e-07 1.8669751815468854e-07
+  hidden translation_30 0 0.098 0.1
+  hidden rotation_30 -3.344201924987379e-08 0.9999999999999987 -3.59706689541864e-08 1.4979701020918152
+  hidden position_30_0 -8.032166079198502e-11
+  hidden linearVelocity_30 1.0003558237925343e-07 -8.341957524965645e-08 -2.5761964194259748e-08
+  hidden angularVelocity_30 1.35386598722939e-07 3.6129571994154125e-07 1.3451165385037848e-07
+  hidden translation_31 0.105 0.015 0
+  hidden rotation_31 1 0 0 0
+  hidden position_31_0 -6.669740129914113e-09
+  hidden linearVelocity_31 7.55588213896553e-08 -7.264550711724438e-08 -3.001200655674124e-08
+  hidden angularVelocity_31 1.3538743360673375e-07 3.612961218760855e-07 1.345117133280756e-07
+  hidden translation_32 0 0 0
+  hidden rotation_32 0 0 1 0
+  hidden position_32_0 8.07948408795538e-12
+  hidden linearVelocity_32 5.727053730464383e-08 -6.414883666483459e-08 -3.2046334733592725e-08
+  hidden angularVelocity_32 1.5897356510299207e-07 3.375624240395038e-07 1.3698792725005012e-07
+  hidden translation_33 0.05595 0 0
+  hidden rotation_33 1 0 0 0
+  hidden position_33_0 3.0742241498686733e-10
+  hidden position_33_1 3.074198744320873e-10
+  hidden position_33_2 4.287024297418418e-11
+  hidden linearVelocity_33 3.656975518638185e-08 -5.358063309690409e-08 -3.405570710834533e-08
+  hidden angularVelocity_33 1.5909225594797344e-07 3.374431396889598e-07 1.347157433697937e-07
+  hidden translation_34 0.069 -0.013 -0.005
+  hidden rotation_34 0 1 0 0.9599999684768986
+  hidden position_34_0 1.371731758839028e-10
+  hidden linearVelocity_34 2.360590734677196e-08 -4.950509294268109e-08 -2.8954577488524434e-08
+  hidden angularVelocity_34 1.5909228952861274e-07 3.374431847969805e-07 1.3471572240529806e-07
+  hidden translation_35 0.014 0 0
+  hidden rotation_35 0 1 0 0.9599999860100403
+  hidden position_35_0 1.2767710996066926e-11
+  hidden linearVelocity_35 2.130518693180832e-08 -5.009643171894327e-08 -2.4756240267238002e-08
+  hidden angularVelocity_35 1.5909215948096916e-07 3.374430600049259e-07 1.3471572029759456e-07
+  hidden translation_36 0.014 0 0
+  hidden rotation_36 0 1 0 0.9599999987418054
+  hidden linearVelocity_36 2.3026423841390162e-08 -5.226233079495472e-08 -2.1363623437728857e-08
+  hidden angularVelocity_36 1.5909216332679205e-07 3.3744308802575866e-07 1.347157236866636e-07
+  hidden translation_37 0.069 0.013 -0.005
+  hidden rotation_37 0 0.9999999999999999 0 0.959999968533322
+  hidden position_37_0 1.3716657046879435e-10
+  hidden linearVelocity_37 2.1136424372619926e-08 -4.7020291359134496e-08 -3.2262311258801267e-08
+  hidden angularVelocity_37 1.5909209205896566e-07 3.374430884534698e-07 1.3471574132365106e-07
+  hidden translation_38 0.014 0 0
+  hidden rotation_38 0 1 0 0.9599999860585207
+  hidden position_38_0 1.2765633309345942e-11
+  hidden linearVelocity_38 1.8835707919975166e-08 -4.761163280594849e-08 -2.8063972944915274e-08
+  hidden angularVelocity_38 1.590921229191395e-07 3.3744304457959877e-07 1.3471575089125558e-07
+  hidden translation_39 0.014 0 0
+  hidden rotation_39 0 1 0 0.9599999987481647
+  hidden linearVelocity_39 2.0556947468908952e-08 -4.9777530368117184e-08 -2.467135616806153e-08
+  hidden angularVelocity_39 1.5909213023820713e-07 3.3744306526993446e-07 1.3471575234979028e-07
+  hidden translation_40 0.049 0 -0.026
+  hidden position_40_0 3.332567179276121e-11
+  hidden linearVelocity_40 2.6183964067463034e-08 -5.248635991762853e-08 -2.4531534043713486e-08
+  hidden angularVelocity_40 1.5909228598554214e-07 3.374431672281055e-07 1.3471574563638104e-07
+  hidden translation_41 0.014 0 0
+  hidden rotation_41 0 -1 0 0.9599999966011922
+  hidden linearVelocity_41 2.3005328935330152e-08 -5.0183259053364154e-08 -2.6546619621532296e-08
+  hidden angularVelocity_41 1.590922952685046e-07 3.3744317790439907e-07 1.347157468617708e-07
+  hidden translation_42 0 -0.05 -0.085
+  hidden rotation_42 0 -0.7071067811865475 -0.7071067811865475 5.16191365590357e-08
+  hidden position_42_0 -3.4864332330138127e-07
+  hidden linearVelocity_42 5.927155829701038e-08 -7.572060668809336e-08 -6.668394210658342e-10
+  hidden angularVelocity_42 1.652179303296996e-07 3.9049516877521435e-07 1.7086534605671696e-07
+  hidden translation_43 0 0 0
+  hidden rotation_43 -1 0 0 3.4882724019049525e-07
+  hidden position_43_0 2.5695422247455774e-08
+  hidden linearVelocity_43 4.7628837338841654e-08 -6.950324590434231e-08 4.0953438289166196e-09
+  hidden angularVelocity_43 3.1156430805051887e-07 2.4397184849767973e-07 1.662225460014591e-07
+  hidden translation_44 0 0 0
+  hidden rotation_44 0 1 0 2.9802322387695313e-08
+  hidden position_44_0 -2.076059934042478e-08
+  hidden linearVelocity_44 3.752059595257311e-08 -5.0150188233908006e-08 -2.665763946181057e-09
+  hidden angularVelocity_44 3.1171187281268845e-07 2.4361290970253465e-07 1.6136402363209928e-07
+  hidden translation_45 0 0 -0.1
+  hidden rotation_45 0 1 0 0
+  hidden position_45_0 -1.1338003806829783e-07
+  hidden linearVelocity_45 1.4117757491474418e-08 -1.754778239564858e-08 -3.967633379076335e-09
+  hidden angularVelocity_45 3.1179590846191656e-07 2.433854887338663e-07 1.565054748906226e-07
+  hidden translation_46 0 0 -0.1029
+  hidden rotation_46 0 -1 0 1.1151007970493858e-07
+  hidden position_46_0 -3.2983336315967276e-07
+  hidden linearVelocity_46 -6.677035365157949e-10 1.5124025222059448e-09 -2.1070427752001474e-09
+  hidden angularVelocity_46 -2.4157970727562604e-08 -9.056540342111418e-08 1.5167921716058115e-07
+  hidden translation_47 0 0 0
+  hidden rotation_47 -1 0 0 3.2917740992269735e-07
+  hidden linearVelocity_47 5.565128285638021e-10 5.292296665054511e-10 4.3385525745521614e-10
+  hidden angularVelocity_47 -1.7044924116405323e-07 5.680922675018542e-08 1.4660367834682148e-07
+  hidden translation_48 0.019972456339847122 -0.007076422400032811 -0.03999468134313923
+  hidden rotation_48 7.128606012333974e-06 -2.448894615180358e-06 0.9999999999715931 -3.1415825845385505
+  hidden linearVelocity_48 -5.189556298521615e-10 7.028936708545541e-10 5.752857404865572e-10
+  hidden angularVelocity_48 -1.704130125704413e-07 5.681227831271937e-08 1.417319933198927e-07
+  hidden translation_52 0 0.05 -0.085
+  hidden rotation_52 0 -0.7071067811865476 0.7071067811865476 1.632340423778195e-07
+  hidden position_52_0 3.140451279554857e-07
+  hidden linearVelocity_52 5.7981280809654394e-08 -7.456609650610596e-08 -1.1093938545353602e-08
+  hidden angularVelocity_52 3.522711673954507e-07 5.768837088187809e-07 -1.6669898107763686e-07
+  hidden translation_53 0 0 0
+  hidden rotation_53 0.9999999999999999 0 0 3.139869497076496e-07
+  hidden position_53_0 3.498621179298059e-08
+  hidden linearVelocity_53 4.356456238343213e-08 -6.577603720580723e-08 -7.864288092788268e-09
+  hidden angularVelocity_53 5.234179519130175e-07 4.0400913883109075e-07 -1.6134969667838065e-07
+  hidden translation_54 0 0 0
+  hidden rotation_54 0 1 0 2.9802322387695313e-08
+  hidden position_54_0 3.8230806932622005e-08
+  hidden linearVelocity_54 2.304142536859736e-08 -4.528295248217252e-08 -1.88245668853299e-08
+  hidden angularVelocity_54 5.232609346016374e-07 4.043707407537993e-07 -1.5625470452512906e-07
+  hidden translation_55 0 0 -0.1
+  hidden rotation_55 0 1 0 4.2146848510894035e-08
+  hidden position_55_0 6.244973237788216e-09
+  hidden linearVelocity_55 -1.514208713136012e-08 1.6092502936604486e-09 -2.0980098319800626e-08
+  hidden angularVelocity_55 5.232483826537025e-07 4.0468228725484043e-07 -1.5115967409908916e-07
+  hidden translation_56 0 0 -0.1029
+  hidden rotation_56 0 1 0 0
+  hidden position_56_0 3.9947121230073065e-07
+  hidden linearVelocity_56 -4.0320839470260436e-08 3.1273639128371675e-08 -1.7851717271982768e-08
+  hidden angularVelocity_56 -5.564883415012481e-07 -6.681364846731415e-07 -1.4596194788031312e-07
+  hidden translation_57 0 0 0
+  hidden rotation_57 1 0 0 3.99840112477504e-07
+  hidden linearVelocity_57 -1.1137881970057108e-08 8.189601170788644e-09 4.633896957275245e-09
+  hidden angularVelocity_57 -4.2305377141893174e-07 -8.023131399325183e-07 -1.4066917062079003e-07
+  hidden translation_58 0.019963414507368882 0.006953986552833302 -0.039982616786724504
+  hidden rotation_58 8.942052941151768e-06 -2.5865882859402537e-06 0.9999999999566748 -3.1415853814120047
+  hidden linearVelocity_58 -3.2898364547016243e-09 2.3433152937613255e-09 8.735852635401089e-10
+  hidden angularVelocity_58 -4.229528704387265e-07 -8.021673849497793e-07 -1.3552847466617317e-07
+  translation 0.20747345891793656 0.8273770767708852 0.33248557651521055
+  rotation -0.0006034422681431984 -0.001220277174117193 -0.9999990733900944 0.7885550007890324
+  controller "my_controller"
+}
